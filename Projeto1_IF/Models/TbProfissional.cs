@@ -17,16 +17,22 @@ public partial class TbProfissional
     [Key]
     public int IdProfissional { get; set; }
 
+    [Display(Name ="Área de Atuação")]
     public int? IdTipoProfissional { get; set; }
 
+    [Display(Name = "Contrato")]
     public int IdContrato { get; set; }
 
+    [Display(Name = "Acesso")]
     public int? IdTipoAcesso { get; set; }
 
+    [Display(Name = "Cidade")]
     public int IdCidade { get; set; }
 
     [Required]
     [StringLength(128)]
+
+    [Display(Name = "Usuário")]
     public string IdUser { get; set; }
 
     [Required]
@@ -43,6 +49,8 @@ public partial class TbProfissional
     [Column("CRM_CRN")]
     [StringLength(20)]
     [Unicode(false)]
+
+    [Display(Name = "CRM")]
     public string CrmCrn { get; set; }
 
     [StringLength(100)]
